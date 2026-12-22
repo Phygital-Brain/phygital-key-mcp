@@ -1001,7 +1001,7 @@ checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 [[package]]
 name = "phygital-key-gate"
 version = "0.6.0"
-source = "git+https://github.com/Phygital-Brain/phygital-key?branch=main#e8158b7d2333fc0be060c00180fb515d3a557ef8"
+source = "git+https://github.com/Phygital-Brain/phygital-key?branch=main#9fdcb743d8c246cdef9c580a1a927fbdafc27dda"
 dependencies = [
  "axum",
  "base64",
@@ -1039,7 +1039,7 @@ dependencies = [
 [[package]]
 name = "phygital-key-verify"
 version = "0.6.0"
-source = "git+https://github.com/Phygital-Brain/phygital-key?branch=main#e8158b7d2333fc0be060c00180fb515d3a557ef8"
+source = "git+https://github.com/Phygital-Brain/phygital-key?branch=main#9fdcb743d8c246cdef9c580a1a927fbdafc27dda"
 dependencies = [
  "base64",
  "p256",
@@ -1255,9 +1255,9 @@ checksum = "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f"
 
 [[package]]
 name = "ryu-js"
-version = "0.2.2"
+version = "1.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6518fc26bced4d53678a22d6e423e9d8716377def84545fe328236e3af070e7f"
+checksum = "1f232fd0249f55adbe7f15bee58bbbd3d40708000b84e6482066d2ba599e08a9"
 
 [[package]]
 name = "schemars"
@@ -1310,6 +1310,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "serde-transcode"
+version = "1.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "655b0cffa180a1a71ed523dc0a9aa9a2711f5d172c2f066393e76f386e9bba3c"
+dependencies = [
+ "serde",
+]
+
+[[package]]
 name = "serde_core"
 version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1342,12 +1351,13 @@ dependencies = [
 
 [[package]]
 name = "serde_jcs"
-version = "0.2.0"
+version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d3a60f3fda61525e439ef6d67422118f11e986566997d9021c56867ad814a0aa"
+checksum = "4966857b5b2e83ae3cee6ce41480b800b3bf7a74597cf4a1ee47c5d4d63ed002"
 dependencies = [
  "ryu-js",
  "serde",
+ "serde-transcode",
  "serde_json",
 ]
 
